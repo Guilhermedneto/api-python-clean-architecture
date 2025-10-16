@@ -1,0 +1,176 @@
+# Ambiente Virtual
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# Arquivos de configuração locais (SEGURANÇA)
+.env
+.env.local
+.env.development
+.env.production
+.env.staging
+.env.test
+
+# Secrets e credenciais (CRÍTICO - NUNCA COMMITAR)
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+credentials/
+.secrets
+rollbar.token
+database.url
+*_secret*
+*_password*
+*_token*
+
+# Banco de dados SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dados sensíveis e temporários
+uploads/
+downloads/
+temp/
+tmp/
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Arquivos de backup e recovery
+*.backup
+*.recovery
+dump.rdb
+*.dump
+
+# Certificados SSL
+*.crt
+*.cert
+*.ca-bundle
+ssl/
+
+# Arquivos específicos da aplicação
+usuarios.db*
+UsuariosDB*
+rollbar_cache/
+security_logs/
